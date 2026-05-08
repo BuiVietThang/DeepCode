@@ -1,0 +1,10 @@
+import Stack from "./stack.js";
+let myStack = [];
+Stack.push(myStack, 10);
+Stack.push(myStack, 20);
+Stack.push(myStack, 30);
+Stack.printStack(myStack);
+let top = Stack.peekStack(myStack);
+console.log("Phần tử đỉnh stack: " + top);
+console.log("xóa phần tử đỉnh stack: " + Stack.pop(myStack));
+Stack.printStack(myStack);
